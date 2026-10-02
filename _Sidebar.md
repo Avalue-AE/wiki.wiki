@@ -1,5 +1,7 @@
 ## x86 Industrial & Embedded Motherboard
+<!-- 這段暫時隱藏
 - [Windows API](Windows-API)
+-->
 - [Renity Sentinel Diagnostic Data Collector](Renity-Sentinel-Diagnostic-Data-Collector)
 
 ## RISC
