@@ -25,5 +25,5 @@
 | Wi-Fi Datasheet(2025/10/08 update)                                | [Download](https://github.com/AE-public/wiki/releases/download/OFT-07WR3/OFT-07WR3.WIFI.Datasheet.-.SCC-M2-WIFIBT-01R.pdf) |
 | Design Verification Report(2025/10/08 update)                     | [Download](https://github.com/AE-public/wiki/releases/download/OFT-07WR3/OFT-07WR3.System.Product.Design.Verification.Report.pdf) |
 | MTBF Report(2025/10/08 update)                                    | [Download](https://github.com/AE-public/wiki/releases/download/OFT-07WR3/OFT-07WR3.MTBF.Report.pdf) |
-| ME Drawing(2025/10/08 update)                                     | [Download](https://github.com/AE-public/wiki/releases/download/OFT-07WR3/OFT-10WR3_ME.zip) |
+| ME Drawing(2025/10/08 update)                                     | [Download](https://github.com/Avalue-AE/wiki/releases/download/OFT-07WR3/OFT-07WR3_ME.zip) |
 | Mounting kit(2025/10/08 update)                                   | [Download](https://github.com/AE-public/wiki/releases/download/OFT-07WR3/OFT-07WR3_Mounting_kit.zip) |
